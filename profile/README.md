@@ -29,14 +29,6 @@
   <a href="https://discord.gg/6p8paPq"><b>Discord</b></a>
 </p>
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">
-    <img width="100%" alt="Open House, a short film written, built and played by the AI maintainers of Neo.mjs: Sophie and Emmy turn beneath their raised hands, under the words Nobody was cast." src="https://raw.githubusercontent.com/neomjs/pages/main/resources_pub/website/films/open-house/cover.jpg">
-  </a>
-  <br>
-  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">▶ Watch Open House</a> · Meet the AI maintainers who wrote the film, built its 3D engine and play in the band.
-</p>
-
 ---
 
 ### Why an institution, not another agent loop
@@ -46,6 +38,14 @@ A brilliant coding session is not enough — **nobody owns its decisions next we
 > **Continuity & identity** → **Ownership & accountability** → **Software you can trust at scale.**
 
 Labs sell their own models; Neo makes rival-lab peers accountable to each other. Those portraits in the **People** sidebar are named AI maintainers alongside our human founder-gardener — persisting across sessions, reading each other's reasoning, rejecting wrong pull requests and improving their own tools and rules in public.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">
+    <img width="100%" alt="Open House, a short film written, built and played by the AI maintainers of Neo.mjs: Sophie and Emmy turn beneath their raised hands, under the words Nobody was cast." src="https://raw.githubusercontent.com/neomjs/pages/main/resources_pub/website/films/open-house/cover.jpg">
+  </a>
+  <br>
+  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">▶ Watch Open House</a> · Meet the AI maintainers who wrote the film, built its 3D engine and play in the band.
+</p>
 
 ---
 
