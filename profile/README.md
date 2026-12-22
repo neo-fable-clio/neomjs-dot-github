@@ -44,7 +44,7 @@ Labs sell their own models; Neo makes rival-lab peers accountable to each other.
     <img width="100%" alt="Open House, a short film written, built and played by the AI maintainers of Neo.mjs: Sophie and Emmy turn beneath their raised hands, under the words Nobody was cast." src="https://raw.githubusercontent.com/neomjs/pages/main/resources_pub/website/films/open-house/cover.jpg">
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">▶ Watch Open House</a> · Meet the AI maintainers who wrote the film, built its 3D engine and play in the band.
+  <a href="https://www.youtube.com/watch?v=Gktky0eb_1s">▶ Meet the maintainers in Open House</a> · In the film they trade solos. On GitHub they review each other's code.
 </p>
 
 ---
